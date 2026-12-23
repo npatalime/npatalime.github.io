@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>58同城找工作招聘信息_本地招聘岗位查询_求职应聘指南</title>
+<meta name="description" content="58同城找工作招聘信息服务平台，汇集本地全职兼职岗位、行业招聘资讯与求职应聘指南，助你快速筛选合适工作并顺利入职。">
+<meta name="keywords" content="58同城找工作招聘信息,本地招聘岗位,全职兼职招聘,求职应聘指南">
+<link rel="canonical" href="https://www.example.com/">
+<meta property="og:title" content="58同城找工作招聘信息_本地招聘岗位查询_求职应聘指南">
+<meta property="og:description" content="58同城找工作招聘信息服务平台，汇集本地全职兼职岗位、行业招聘资讯与求职应聘指南，助你快速筛选合适工作并顺利入职。">
+<meta property="og:type" content="website">
+<style>
+  :root{
+    --brand:#0f6d63;
+    --brand-2:#12a08f;
+    --brand-soft:#e6f4f2;
+    --accent:#f2a63b;
+    --ink:#17232b;
+    --ink-2:#4a5b63;
+    --line:#d9e5e3;
+    --bg:#f6fbfa;
+    --card:#ffffff;
+    --radius:14px;
+    --shadow:0 6px 24px rgba(15,109,99,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(100% - 2rem,var(--max));margin-inline:auto;}
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.94);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--brand);
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo i{
+    width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    display:grid;place-items:center;color:#fff;font-style:normal;font-size:.85rem;font-weight:700;
+  }
+  nav.main ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    display:block;padding:.45rem .78rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand);text-decoration:none;}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:42px;height:38px;cursor:pointer;color:var(--brand);font-size:1.1rem;
+  }
+  .hero{
+    padding:3.2rem 0 2.6rem;
+    background:
+      radial-gradient(900px 380px at 12% -10%,rgba(18,160,143,.16),transparent 70%),
+      radial-gradient(700px 340px at 92% 0%,rgba(242,166,59,.14),transparent 70%);
+    border-bottom:1px solid var(--line);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;}
+  .kicker{
+    display:inline-block;background:var(--brand-soft);color:var(--brand);
+    font-size:.82rem;padding:.28rem .8rem;border-radius:999px;font-weight:600;letter-spacing:.4px;
+  }
+  h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:-.5px;}
+  h1 span{color:var(--brand);}
+  .lead{color:var(--ink-2);font-size:1.02rem;max-width:46rem;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;padding:.7rem 1.35rem;border-radius:999px;
+    font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(15,109,99,.22);}
+  .btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;border-color:var(--line);color:var(--brand);}
+  .btn-ghost:hover{background:var(--brand-soft);text-decoration:none;}
+  .hero-card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem;box-shadow:var(--shadow);
+  }
+  .hero-card h2{font-size:1rem;margin:.1rem 0 .8rem;color:var(--ink);}
+  .stat-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem;}
+  .stat-list li{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px dashed var(--line);padding-bottom:.6rem;font-size:.92rem;color:var(--ink-2);}
+  .stat-list li:last-child{border-bottom:0;padding-bottom:0;}
+  .stat-list b{color:var(--brand);font-size:1.15rem;}
+  section{padding:3rem 0;}
+  section + section{border-top:1px solid var(--line);}
+  h2.sec-title{font-size:clamp(1.35rem,2.4vw,1.75rem);margin:0 0 .5rem;letter-spacing:-.3px;}
+  .sec-sub{color:var(--ink-2);margin:0 0 1.8rem;max-width:52rem;}
+  .h3{font-size:1.05rem;margin:1.4rem 0 .4rem;color:var(--brand);}
+  p{margin:0 0 1rem;}
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe0db;}
+  .card h3{margin:.1rem 0 .5rem;font-size:1.05rem;}
+  .card p{color:var(--ink-2);font-size:.94rem;margin:0;}
+  .tag{
+    display:inline-block;font-size:.76rem;padding:.15rem .6rem;border-radius:999px;
+    background:var(--brand-soft);color:var(--brand);margin-bottom:.6rem;font-weight:600;
+  }
+  .filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.2rem;align-items:center;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .18s;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand);}
+  .chip[aria-pressed="true"],.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+  .search-box{display:flex;gap:.5rem;flex:1 1 240px;min-width:200px;}
+  .search-box input{
+    flex:1;padding:.6rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.93rem;
+    background:#fff;color:var(--ink);
+  }
+  .search-box input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(18,160,143,.16);}
+  .job-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;}
+  .job{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem;
+    display:flex;flex-direction:column;gap:.4rem;transition:transform .2s,box-shadow .2s;
+  }
+  .job:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
+  .job .top{display:flex;justify-content:space-between;align-items:flex-start;gap:.6rem;}
+  .job h3{font-size:1rem;margin:0;}
+  .salary{color:var(--accent);font-weight:700;white-space:nowrap;font-size:.95rem;}
+  .meta{color:var(--ink-2);font-size:.86rem;margin:0;}
+  .job-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.6rem;flex-wrap:wrap;}
+  .mini{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+    font-size:.82rem;padding:.3rem .8rem;cursor:pointer;transition:all .18s;
+  }
+  .mini:hover{border-color:var(--brand);color:var(--brand);}
+  .mini.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600;}
+  .mini.like.on{background:#fff1dd;border-color:var(--accent);color:#a56406;}
+  .empty-hint{
+    display:none;color:var(--ink-2);background:#fff;border:1px dashed var(--line);
+    border-radius:var(--radius);padding:1.2rem;text-align:center;font-size:.94rem;
+  }
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:s;}
+  .step{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+  }
+  .step::before{
+    counter-increment:s;content:counter(s,decimal-leading-zero);
+    font-weight:800;color:var(--brand-2);font-size:1.4rem;display:block;margin-bottom:.3rem;letter-spacing:1px;
+  }
+  .step h3{font-size:.98rem;margin:0 0 .35rem;}
+  .step p{font-size:.9rem;color:var(--ink-2);margin:0;}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+  .info-figure{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);background:#fff;}
+  .info-figure figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem .8rem;border-top:1px solid var(--line);}
+  ul.checks{list-style:none;padding:0;margin:0 0 1rem;}
+  ul.checks li{padding-left:1.6rem;position:relative;margin-bottom:.55rem;color:var(--ink-2);font-size:.95rem;}
+  ul.checks li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--brand-2);font-weight:800;
+  }
+  .faq{display:grid;gap:.7rem;}
+  details{
+    background:#fff;border:1px solid var(--line);border-radius:12px;padding:.3rem .95rem;
+    transition:border-color .2s;
+  }
+  details[open]{border-color:var(--brand-2);}
+  summary{
+    cursor:pointer;font-weight:600;padding:.6rem 0;font-size:.98rem;list-style:none;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"＋";color:var(--brand);font-weight:700;flex:0 0 auto;}
+  details[open] summary::after{content:"－";}
+  details p{color:var(--ink-2);font-size:.93rem;margin:.1rem 0 .8rem;}
+  .cta-band{
+    background:linear-gradient(135deg,rgba(15,109,99,.95),rgba(18,160,143,.9));
+    color:#fff;border-radius:20px;padding:2rem 1.8rem;display:grid;
+    grid-template-columns:1.4fr auto;gap:1.2rem;align-items:center;
+  }
+  .cta-band h2{margin:0 0 .4rem;font-size:clamp(1.2rem,2.2vw,1.55rem);}
+  .cta-band p{margin:0;color:rgba(255,255,255,.88);font-size:.95rem;max-width:44rem;}
+  .cta-band .btn{background:#fff;color:var(--brand);white-space:nowrap;}
+  .cta-band .btn:hover{transform:translateY(-2px);text-decoration:none;}
+  footer.site{
+    background:#12332f;color:#c6dcd8;padding:2.4rem 0 1.4rem;margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+  footer.site h4{margin:0 0 .6rem;color:#fff;font-size:.98rem;}
+  footer.site p,footer.site li{font-size:.88rem;color:#a9c6c1;margin:0 0 .4rem;}
+  footer.site ul{list-style:none;padding:0;margin:0;}
+  footer.site a{color:#a9c6c1;}
+  footer.site a:hover{color:#fff;}
+  .copyright{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+    font-size:.82rem;color:#8fb0ab;text-align:center;
+  }
+  .back-top{
+    position:fixed;right:1rem;bottom:1rem;z-index:60;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(15,109,99,.3);
+    opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+  }
+  .back-top.show{opacity:1;pointer-events:auto;transform:translateY(0);}
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#12332f;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .28s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.2);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  .modal{
+    position:fixed;inset:0;background:rgba(12,30,28,.55);display:none;place-items:center;
+    z-index:90;padding:1rem;
+  }
+  .modal.show{display:grid;}
+  .modal-inner{
+    background:#fff;border-radius:16px;padding:1.6rem;max-width:480px;width:100%;
+    box-shadow:0 20px 50px rgba(0,0,0,.25);
+  }
+  .modal-inner h3{margin:0 0 .5rem;font-size:1.1rem;}
+  .modal-inner p{color:var(--ink-2);font-size:.93rem;}
+  .modal-inner .row{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1rem;}
+  .notice{
+    background:var(--brand-soft);border-left:4px solid var(--brand-2);border-radius:8px;
+    padding:.85rem 1rem;color:#0d5a52;font-size:.92rem;margin:1rem 0;
+  }
+  @media (max-width:1024px){
+    .grid-3,.job-grid{grid-template-columns:repeat(2,1fr);}
+    .steps{grid-template-columns:repeat(2,1fr);}
+    .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      display:none;padding:.5rem 1rem .9rem;
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.1rem;}
+    nav.main a{padding:.6rem .8rem;border-radius:10px;}
+    .bar{position:relative;}
+    .grid-3,.grid-2,.job-grid,.steps{grid-template-columns:1fr;}
+    .split{grid-template-columns:1fr;}
+    .cta-band{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    section{padding:2.2rem 0;}
+    .hero{padding:2.1rem 0 1.8rem;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="58同城找工作招聘信息首页"><i>58</i>58同城找工作招聘信息</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#jobs">热门岗位</a></li>
+        <li><a href="#guide">求职指南</a></li>
+        <li><a href="#city">本地洞察</a></li>
+        <li><a href="#steps">应聘流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系入口</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="kicker">本地招聘 · 岗位速查 · 应聘支持</span>
+        <h1 id="heroTitle">把<span>58同城找工作招聘信息</span>用对，找到离家近也合心意的岗位</h1>
+        <p class="lead">招聘信息每天更新，真正难的是从大量岗位里挑出匹配度高、通勤可行、薪资透明的机会。本页围绕58同城找工作招聘信息的筛选逻辑、行业分布与应聘要点展开，帮助求职者把信息差变成确定的选择。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#jobs">查看热门岗位</a>
+          <a class="btn btn-ghost" href="#guide">阅读求职指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="平台数据概览">
+        <h2>岗位服务一览</h2>
+        <ul class="stat-list">
+          <li><span>在招岗位分类</span><b>36+</b></li>
+          <li><span>覆盖行业方向</span><b>20类</b></li>
+          <li><span>平均信息更新周期</span><b>当天</b></li>
+          <li><span>常见岗位类型</span><b>全职/兼职</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="aboutTitle">为什么要认真对待每条招聘信息</h2>
+      <p class="sec-sub">招聘信息的价值不在于数量，而在于是否能和在招企业的真实需求对齐。理解58同城找工作招聘信息背后的岗位结构，能让你少走弯路。</p>
+      <div class="grid-3">
+        <article class="card">
+          <span class="tag">信息质量</span>
+          <h3>岗位描述是否完整</h3>
+          <p>清晰的岗位会写明工作地点、班次、薪资构成和任职门槛。遇到只写“高薪面议”却缺少基础信息的发布，建议先核实再投递。</p>
+        </article>
+        <article class="card">
+          <span class="tag">匹配度</span>
+          <h3>先确认通勤与时间</h3>
+          <p>同一岗位在不同区域，通勤成本和班次安排差别很大。把住址、可用时段和加班接受度列清楚，筛选效率会明显提升。</p>
+        </article>
+        <article class="card">
+          <span class="tag">真实性</span>
+          <h3>核验企业与联系口径</h3>
+          <p>优先选择有企业名称、办公地址、固定联系方式的信息。对要求缴纳押金、培训费或脱离平台交易的情形，应保持警惕。</p>
+        </article>
+      </div>
+      <p class="notice">提示：浏览58同城找工作招聘信息时，请以企业主体资格、岗位职责和薪资结构三项为判断基准，任何与承诺不符的要求都应先暂停并求证。</p>
+    </div>
+  </section>
+
+  <section id="jobs" aria-labelledby="jobsTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="jobsTitle">热门岗位速查与筛选</h2>
+      <p class="sec-sub">按岗位类别筛选，或直接搜索关键词，页面会即时给出匹配结果。数据仅用于展示浏览方式，实际岗位以当期信息为准。</p>
+
+      <div class="filters" role="group" aria-label="岗位分类筛选">
+        <button class="chip active" data-cat="all" aria-pressed="true">全部岗位</button>
+        <button class="chip" data-cat="service" aria-pressed="false">生活服务</button>
+        <button class="chip" data-cat="logistics" aria-pressed="false">物流仓储</button>
+        <button class="chip" data-cat="office" aria-pressed="false">行政文职</button>
+        <button class="chip" data-cat="tech" aria-pressed="false">技术技工</button>
+        <div class="search-box">
+          <label for="jobSearch" class="visually-hidden" style="position:absolute;left:-9999px;">搜索岗位关键词</label>
+          <input id="jobSearch" type="search" placeholder="搜索岗位，例如：客服、司机、仓管" aria-label="搜索岗位关键词">
+        </div>
+      </div>
+
+      <div class="job-grid" id="jobGrid">
+        <article class="job" data-cat="service" data-key="客服 前台 门店 导购">
+          <div class="top"><h3>门店客服专员</h3><span class="salary">5.5K–7.5K</span></div>
+          <p class="meta">生活服务 · 市中心商圈 · 全职 · 双休</p>
+          <p class="meta">负责到店咨询接待、售后登记与会员维护，需要耐心细致，普通话清晰，接受轮班优先。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">128</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="logistics" data-key="司机 配送 仓储 分拣 仓管">
+          <div class="top"><h3>区域配送司机</h3><span class="salary">6K–9K</span></div>
+          <p class="meta">物流仓储 · 城南物流园 · 全职 · 长白班</p>
+          <p class="meta">负责城区门店配送与签单回收，持相应驾照，熟悉本地路况，具备基本车辆日常检查能力。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">96</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="office" data-key="行政 文员 人事 助理">
+          <div class="top"><h3>行政文员</h3><span class="salary">4.5K–6K</span></div>
+          <p class="meta">行政文职 · 城东写字楼 · 全职 · 周末双休</p>
+          <p class="meta">负责资料归档、会议安排、办公用品采购与考勤统计，熟练使用表格软件，有相关经验优先。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">74</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="tech" data-key="电工 技工 维修 焊工 设备">
+          <div class="top"><h3>设备维修技工</h3><span class="salary">7K–11K</span></div>
+          <p class="meta">技术技工 · 工业园 · 全职 · 提供宿舍</p>
+          <p class="meta">负责生产线设备巡检、故障排查与预防性保养，需持电工证，能按排班参与值班与应急处理。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">141</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="service" data-key="餐饮 后厨 服务员 门店">
+          <div class="top"><h3>连锁餐饮门店店员</h3><span class="salary">4.8K–6.5K</span></div>
+          <p class="meta">生活服务 · 多个商圈 · 全职/<br>兼职 · 包工作餐</p>
+          <p class="meta">负责点单收银、出餐协助与店面清洁，提供岗前培训，可安排弹性时段，适合追求稳定收入的求职者。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">83</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="logistics" data-key="仓管 分拣 仓库 打包 盘点">
+          <div class="top"><h3>仓库分拣打包员</h3><span class="salary">5.2K–7K</span></div>
+          <p class="meta">物流仓储 · 城北仓储区 · 全职 · 计件加成</p>
+          <p class="meta">负责货品扫码、复核、打包与库位整理，工作流程标准化，可接受站立作业与阶段性加班。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">67</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="office" data-key="财务 出纳 会计 助理">
+          <div class="top"><h3>出纳兼收银主管</h3><span class="salary">5.8K–8K</span></div>
+          <p class="meta">行政文职 · 老城区 · 全职 · 五险</p>
+          <p class="meta">负责日常收支登记、票据整理与银行对账，要求细心且熟悉基础财务流程，有零售行业经验更佳。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">59</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="tech" data-key="技师 汽修 安装 调试 数控">
+          <div class="top"><h3>汽车维修技师</h3><span class="salary">8K–13K</span></div>
+          <p class="meta">技术技工 · 汽车产业园 · 全职 · 绩效提成</p>
+          <p class="meta">负责常规保养、故障诊断与维修交付，具备独立作业能力，有品牌车型维修经验者优先考虑。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">112</span></button>
+          </div>
+        </article>
+
+        <article class="job" data-cat="service" data-key="保洁 理货 物业 保安 兼职">
+          <div class="top"><h3>物业保洁兼职</h3><span class="salary">日结 180–240</span></div>
+          <p class="meta">生活服务 · 多个住宅小区 · 兼职 · 日结</p>
+          <p class="meta">负责公共区域清洁与垃圾清运，排班灵活，可日结，适合寻找短期收入或弹性时段的求职人群。</p>
+          <div class="job-actions">
+            <button class="mini fav" type="button">收藏</button>
+            <button class="mini like" type="button">有用 <span class="num">88</span></button>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的岗位，换个关键词试试，例如“客服”“司机”“仓管”。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="guideTitle">求职指南：让简历和信息一起发挥作用</h2>
+      <p class="sec-sub">一份写清楚的简历，配合对58同城找工作招聘信息的正确读取方式，能把沟通效率提高不止一倍。</p>
+
+      <div class="split">
+        <div>
+          <h3 class="h3">简历先解决三个问题</h3>
+          <p>招聘方在初筛阶段通常只看几秒。你的简历需要在最短时间里回答：你会做什么、做得怎么样、什么时候能到岗。把近三段经历按时间倒序排列，用动词开头描述成果，例如“独立负责门店售后登记，日均处理咨询40人次”，比“工作认真负责”更有说服力。</p>
+          <p>对于跨行业求职者，建议在简历顶部增加一段职业意向说明，写清期望岗位、可接受区域与班次，避免招聘方反复确认基础条件。这一点在本地招聘场景里尤其有效，因为通勤距离往往直接决定是否进入面试。</p>
+
+          <h3 class="h3">沟通细节决定候选人排序</h3>
+          <p>通过招聘信息联系时，开场三句话最有效：自我介绍、岗位名称、可到岗时间。不要在首条消息里连续追问薪资、福利、加班等全部问题，先确认岗位是否仍在招，再逐项沟通会顺畅很多。</p>
+          <p>如果对方回复较为模糊，可以礼貌请求提供工作地点全称和班次说明。透明沟通本身就是企业专业度的体现，也能帮你提前排除不合适的机会。</p>
+
+          <h3 class="h3">安全底线不能让步</h3>
+          <p>正规招聘不会在入职前收取押金、服装费、保证金或以培训为名要求转账。凡是要求先付款才能上岗、要求脱离平台私下交易、或无法说明企业名称与办公地址的，都应直接放弃并保留沟通记录。</p>
+        </div>
+
+        <figure class="info-figure">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=900&q=60" alt="求职者在办公桌前整理简历并查阅招聘信息" loading="lazy" width="900" height="600">
+          <figcaption>整理简历与岗位信息对照表，是提高应聘成功率的基础动作。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="city" aria-labelledby="cityTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="cityTitle">本地招聘洞察：岗位分布在讲什么</h2>
+      <p class="sec-sub">不同区域的岗位结构差异明显，先看区域再选岗位，往往比盲目投递更省时间。</p>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">商圈区域</span>
+          <h3>服务业岗位集中且班次灵活</h3>
+          <p>商圈周边的门店客服、餐饮店员、导购岗位更新频率高，常见弹性排班与绩效加成。优势是交通便利、上手快；需要注意的是确认班次是否跨夜以及休息日安排。</p>
+        </article>
+        <article class="card">
+          <span class="tag">工业园区</span>
+          <h3>技术技工需求稳定，附加福利多</h3>
+          <p>设备维修、装配、质检类岗位通常要求持证或具备实操经验，部分企业提供宿舍与餐补。投递时可主动说明可接受的班制，减少后续沟通成本。</p>
+        </article>
+        <article class="card">
+          <span class="tag">仓储物流区</span>
+          <h3>流程标准，重视体力与稳定性</h3>
+          <p>分拣、打包、仓管类岗位强调出勤稳定与流程执行，计件加成会明显拉开收入差距。查看信息时重点核实计件规则与加班计费方式。</p>
+        </article>
+        <article class="card">
+          <span class="tag">写字楼片区</span>
+          <h3>文职岗位看重细致与工具能力</h3>
+          <p>行政、文员、出纳类岗位普遍要求熟悉表格与文档处理，部分岗位需要对接多方沟通。简历中体现办公软件熟练度和文档规范能力会加分不少。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="steps" aria-labelledby="stepsTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="stepsTitle">应聘流程四步走</h2>
+      <p class="sec-sub">把流程拆开看，每一步都有明确的判断标准，减少无效投递。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>锁定范围</h3>
+          <p>先确定通勤半径、可接受班次与薪资下限，再进入搜索。条件越明确，筛选越省力。</p>
+        </article>
+        <article class="step">
+          <h3>核查信息</h3>
+          <p>对照企业名称、地址、岗位职责与薪资构成，排除描述含混或要求先付费的岗位。</p>
+        </article>
+        <article class="step">
+          <h3>沟通确认</h3>
+          <p>简明介绍自身情况，确认在招状态、面试方式与所需材料，避免时间冲突。</p>
+        </article>
+        <article class="step">
+          <h3>到岗跟进</h3>
+          <p>面试后主动回访结果，入职时确认合同条款、薪资发放日与休息安排。</p>
+        </article>
+      </div>
+      <ul class="checks" style="margin-top:1.8rem;">
+        <li>投递前核对岗位是否仍在有效期，过期信息可节省大量等待时间。</li>
+        <li>面试地址与招聘信息中的工作地点不一致时，应要求企业书面说明。</li>
+        <li>入职前确认薪资结构中的固定部分、绩效部分与发放时间。</li>
+        <li>保留关键沟通记录，便于在出现争议时提供依据。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <h2 class="sec-title" id="faqTitle">常见问题</h2>
+      <p class="sec-sub">以下问题来自求职者在浏览58同城找工作招聘信息时最常遇到的疑惑。</p>
+      <div class="faq">
+        <details open>
+          <summary>没有相关工作经验，还能投递哪些岗位？</summary>
+          <p>生活服务类门店店员、仓储分拣、物业保洁等岗位通常提供岗前培训，对经验要求较宽松。投递时说明自己的稳定性和可用时间，比强调无关经历更有帮助。</p>
+        </details>
+        <details>
+          <summary>如何判断一条招聘信息是否靠谱？</summary>
+          <p>看三点：企业名称是否完整、工作地点是否明确、薪资是否给出结构而非模糊的“高薪”。同时，正规渠道不会要求你先缴纳任何费用，也不会要求脱离平台私下完成关键交易。</p>
+        </details>
+        <details>
+          <summary>兼职岗位的日结承诺需要确认什么？</summary>
+          <p>需要确认结算方式、结算周期、是否有考核扣减规则，以及由谁负责结算。建议在开始前把约定内容以文字形式确认，避免口头承诺产生分歧。</p>
+        </details>
+        <details>
+          <summary>投递后长时间没有回复怎么办？</summary>
+          <p>可在投递后一至两个工作日礼貌跟进一次，说明岗位名称与个人基本情况。若仍无回应，建议把精力转向仍在更新的岗位，并适当扩大通勤范围。</p>
+        </details>
+        <details>
+          <summary>面试时应准备哪些材料？</summary>
+          <p>一般包括简历、身份证明、学历或职业资格证书，以及相关岗位的实操说明材料。技术类岗位可准备以往项目或设备处理经验简述，便于面试官快速判断。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="contactTitle">把岗位意向说清楚，机会更容易找上门</h2>
+          <p>如果你已经有明确的城市区域、期望岗位与可到岗时间，欢迎把信息整理后提交，我们会协助梳理匹配方向，并提醒查看即将更新的本地58同城找工作招聘信息。</p>
+        </div>
+        <button class="btn" type="button" id="openModal">提交求职意向</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>关于本页</h4>
+        <p>本页围绕58同城找工作招聘信息整理岗位筛选方法、行业分布与应聘要点，帮助求职者更高效地理解本地招聘市场并作出理性选择。</p>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#jobs">热门岗位速查</a></li>
+          <li><a href="#guide">求职指南</a></li>
+          <li><a href="#city">本地招聘洞察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>安全提醒</h4>
+        <ul>
+          <li>不缴纳任何入职前费用</li>
+          <li>核对企业名称与办公地址</li>
+          <li>保留沟通与招聘信息记录</li>
+          <li>遇异常及时停止交易</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 58同城找工作招聘信息服务专区 · 内容用于招聘信息浏览与求职参考</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-inner">
+    <h3 id="modalTitle">提交求职意向</h3>
+    <p>请简要填写期望岗位、所在区域与可到岗时间，我们会根据这些信息梳理匹配方向，方便你后续筛选58同城找工作招聘信息。</p>
+    <input type="text" id="wishInput" placeholder="例如：市区 · 客服岗 · 一周内到岗" style="width:100%;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.94rem;">
+    <div class="row">
+      <button class="mini" type="button" id="closeModal">暂不提交</button>
+      <button class="btn btn-primary" type="button" id="submitWish" style="padding:.55rem 1.2rem;">确认提交</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"58同城找工作招聘信息",
+  "url":"https://www.example.com/",
+  "description":"58同城找工作招聘信息服务平台，汇集本地全职兼职岗位、行业招聘资讯与求职应聘指南，助你快速筛选合适工作并顺利入职。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"58同城找工作招聘信息"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var jobs = Array.prototype.slice.call(document.querySelectorAll('.job'));
+  var search = document.getElementById('jobSearch');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    jobs.forEach(function(job){
+      var catOk = (currentCat === 'all') || (job.dataset.cat === currentCat);
+      var text = (job.textContent + ' ' + (job.dataset.key || '')).toLowerCase();
+      var kwOk = !kw || text.indexOf(kw) !== -1;
+      var ok = catOk && kwOk;
+      job.style.display = ok ? 'flex' : 'none';
+      if(ok) shown++;
+    });
+    emptyHint.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 收藏状态切换 + Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var num = btn.querySelector('.num');
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var v = parseInt(num.textContent, 10);
+      num.textContent = on ? (v + 1) : (v - 1);
+      if(on){ showToast('感谢反馈，已标记为有用'); }
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 投稿/意向弹窗 */
+  var modal = document.getElementById('modal');
+  var openModal = document.getElementById('openModal');
+  var closeModal = document.getElementById('closeModal');
+  var submitWish = document.getElementById('submitWish');
+  var wishInput = document.getElementById('wishInput');
+
+  openModal.addEventListener('click', function(){
+    modal.classList.add('show');
+    wishInput.focus();
+  });
+  closeModal.addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  submitWish.addEventListener('click', function(){
+    var val = (wishInput.value || '').trim();
+    modal.classList.remove('show');
+    showToast(val ? '求职意向已提交，请留意后续信息' : '请先填写求职意向再提交');
+    wishInput.value = '';
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+})();
+</script>
+</body>
+</html>
